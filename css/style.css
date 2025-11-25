@@ -1,0 +1,431 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background: url('../images/background.jpg') no-repeat center center fixed;
+  background-size: cover;
+  color: white;
+  line-height: 1.6;
+}
+
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+/* Title Bar Styles */
+.title-bar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: rgba(92, 21, 86, 0.9);
+  color: white;
+  padding: 15px 30px;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.3);
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+
+.logo-container {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+.logo-container img {
+  height: 45px;
+  border-radius: 5px;
+  transition: transform 0.3s ease;
+}
+
+.logo-container img:hover {
+  transform: scale(1.05);
+}
+
+.nav-links {
+  display: flex;
+  gap: 25px;
+}
+
+.nav-links a {
+  text-decoration: none;
+  color: white;
+  font-weight: 600;
+  padding: 8px 16px;
+  border-radius: 5px;
+  transition: all 0.3s ease;
+  font-size: 16px;
+}
+
+.nav-links a:hover {
+  background-color: rgba(255, 255, 255, 0.2);
+  transform: translateY(-2px);
+}
+
+/* Hero Section */
+.hero-section {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 60vh;
+  position: relative;
+  text-align: center;
+  margin-bottom: 50px;
+}
+
+.hero-section img {
+  max-width: 80%;
+  max-height: 100%;
+  border: 3px solid white;
+  border-radius: 15px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
+}
+
+.hero-section .overlay-text {
+  position: absolute;
+  font-size: 4rem;
+  font-family: 'Brush Script MT', cursive;
+  color: white;
+  text-shadow: 3px 3px 8px black;
+  bottom: 20%;
+  font-weight: bold;
+}
+
+.hero-section .social-icons-overlay {
+  position: absolute;
+  bottom: 8%;
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+}
+
+.social-icons-overlay a {
+  display: inline-block;
+}
+
+.social-icons-overlay img {
+  height: 45px;
+  width: 45px;
+  border-radius: 50%;
+  border: 3px solid white;
+  transition: transform 0.3s ease;
+  cursor: pointer;
+}
+
+.social-icons-overlay img:hover {
+  transform: scale(1.2);
+}
+
+/* About Us Section */
+.about-us {
+  background: rgba(137, 33, 132, 0.8);
+  padding: 60px 20px;
+  text-align: center;
+  border-radius: 15px;
+  margin: 40px auto;
+  backdrop-filter: blur(10px);
+}
+
+.about-us h2 {
+  font-size: 2.5rem;
+  margin-bottom: 30px;
+  color: #f300cf;
+}
+
+.about-us p {
+  font-size: 1.1rem;
+  line-height: 1.8;
+  margin-bottom: 20px;
+  max-width: 900px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+/* Mission & Vision Section */
+.mission-vision {
+  padding: 60px 20px;
+}
+
+.mission-vision .container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 30px;
+}
+
+.mission-vision .card {
+  background: rgba(92, 21, 86, 0.85);
+  padding: 40px;
+  border-radius: 15px;
+  text-align: center;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  border: 2px solid rgba(255, 255, 255, 0.2);
+}
+
+.mission-vision .card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 15px 40px rgba(233, 30, 99, 0.4);
+}
+
+.mission-vision h3 {
+  font-size: 2rem;
+  margin-bottom: 20px;
+  color: #e91e63;
+}
+
+.mission-vision p {
+  font-size: 1.05rem;
+  line-height: 1.7;
+}
+
+/* What We Do Section */
+.what-we-do {
+  background: rgba(0, 0, 0, 0.8);
+  padding: 60px 20px;
+  margin: 40px auto;
+  border-radius: 15px;
+}
+
+.what-we-do h2 {
+  text-align: center;
+  font-size: 2.5rem;
+  margin-bottom: 50px;
+  color: #e91e63;
+}
+
+.activities-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 30px;
+}
+
+.activity-card {
+  background: rgba(92, 21, 86, 0.7);
+  padding: 30px;
+  border-radius: 12px;
+  text-align: center;
+  transition: all 0.3s ease;
+  border: 2px solid rgba(255, 255, 255, 0.1);
+}
+
+.activity-card:hover {
+  transform: translateY(-8px);
+  background: rgba(92, 21, 86, 0.9);
+  box-shadow: 0 10px 30px rgba(233, 30, 99, 0.3);
+}
+
+.activity-card .icon {
+  font-size: 3rem;
+  margin-bottom: 15px;
+}
+
+.activity-card h3 {
+  font-size: 1.4rem;
+  margin-bottom: 15px;
+  color: #e91e63;
+}
+
+.activity-card p {
+  font-size: 0.95rem;
+  line-height: 1.6;
+}
+
+/* Events Section */
+.events-section {
+  padding: 60px 20px;
+}
+
+.events-section h2 {
+  text-align: center;
+  font-size: 2.5rem;
+  margin-bottom: 50px;
+  color: #e91e63;
+}
+
+.events-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 30px;
+}
+
+.event-card {
+  background: rgba(92, 21, 86, 0.85);
+  padding: 35px;
+  border-radius: 15px;
+  transition: all 0.3s ease;
+  border: 2px solid rgba(255, 255, 255, 0.2);
+}
+
+.event-card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 15px 40px rgba(233, 30, 99, 0.4);
+}
+
+.event-date {
+  display: inline-block;
+  background: #e91e63;
+  padding: 8px 20px;
+  border-radius: 20px;
+  font-size: 0.9rem;
+  font-weight: bold;
+  margin-bottom: 15px;
+}
+
+.event-card h3 {
+  font-size: 1.6rem;
+  margin-bottom: 15px;
+  color: white;
+}
+
+.event-card p {
+  font-size: 1rem;
+  line-height: 1.6;
+}
+
+/* Statistics Section */
+.stats-section {
+  background: rgba(133, 30, 135, 0.8);
+  padding: 60px 20px;
+  margin: 40px auto;
+  border-radius: 15px;
+}
+
+.stats-section .container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 40px;
+  text-align: center;
+}
+
+.stat-item {
+  padding: 20px;
+}
+
+.stat-number {
+  font-size: 3rem;
+  font-weight: bold;
+  color: #e91e63;
+  margin-bottom: 10px;
+}
+
+.stat-label {
+  font-size: 1.1rem;
+  color: white;
+}
+
+/* Contact Section */
+.contact-section {
+  padding: 60px 20px;
+  text-align: center;
+}
+
+.contact-section h2 {
+  font-size: 2.5rem;
+  margin-bottom: 20px;
+  color: #e91e63;
+}
+
+.contact-section > p {
+  font-size: 1.1rem;
+  margin-bottom: 40px;
+}
+
+.contact-info {
+  background: rgba(92, 21, 86, 0.85);
+  padding: 40px;
+  border-radius: 15px;
+  display: inline-block;
+  text-align: left;
+  border: 2px solid rgba(255, 255, 255, 0.2);
+}
+
+.contact-item {
+  margin-bottom: 20px;
+  font-size: 1.1rem;
+}
+
+.contact-item strong {
+  color: #e91e63;
+  margin-right: 10px;
+}
+
+.social-links {
+  display: inline-flex;
+  gap: 15px;
+  margin-top: 10px;
+}
+
+.social-links a {
+  color: white;
+  text-decoration: none;
+  padding: 8px 20px;
+  background: rgba(233, 30, 99, 0.7);
+  border-radius: 20px;
+  transition: all 0.3s ease;
+}
+
+.social-links a:hover {
+  background: #e91e63;
+  transform: translateY(-2px);
+}
+
+/* Footer */
+.footer {
+  background: rgba(0, 0, 0, 0.9);
+  padding: 30px 20px;
+  text-align: center;
+  margin-top: 50px;
+}
+
+.footer p {
+  margin: 5px 0;
+  font-size: 0.95rem;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .title-bar {
+    flex-direction: column;
+    gap: 15px;
+    padding: 15px;
+  }
+
+  .nav-links {
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 10px;
+  }
+
+  .hero-section {
+    height: 50vh;
+  }
+
+  .hero-section .overlay-text {
+    font-size: 2.5rem;
+  }
+
+  .hero-section img {
+    max-width: 95%;
+  }
+
+  .about-us h2,
+  .what-we-do h2,
+  .events-section h2,
+  .contact-section h2 {
+    font-size: 2rem;
+  }
+
+  .activities-grid,
+  .events-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .stat-number {
+    font-size: 2.5rem;
+  }
+}
